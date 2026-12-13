@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://doh2uae5ispb2"]
+
+[ext_resource type="Script" uid="uid://b0is0r20y2vco" path="res://Assets/Prefabs/next_level.gd" id="1_8ol8y"]
+[ext_resource type="Texture2D" uid="uid://bgesf7ium1b1r" path="res://Assets/Elixir.png" id="1_t4a64"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o3815"]
+size = Vector2(8, 9)
+
+[node name="Next Level" type="Area2D" unique_id=523843642]
+script = ExtResource("1_8ol8y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=950163512]
+texture = ExtResource("1_t4a64")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1006401287]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_o3815")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
